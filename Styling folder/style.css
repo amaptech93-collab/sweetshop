@@ -1,0 +1,1101 @@
+#first-line{
+    background-color: rgb(139, 69, 0);
+    padding: 5px;
+    margin: auto;
+    color: white;
+    width: 100%;
+    left: 0%;
+    right: 0%;
+    top: 0%;
+    font-family:"Lobster Two";
+}
+.email1{
+    font-family: "Dancing Script";
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+}
+.email1:hover{
+    color: rgb(255, 215, 121);
+}
+.email2{
+    font-family: "Dancing Script";
+    font-size: 20px;
+}
+.email3:hover{
+    color: rgb(255, 215, 121);
+}
+#img img{
+    height: 150px;
+}
+#img{
+    background-color: antiquewhite;
+}
+#navbar{
+    width: 100%;
+    background-color:rgb(139, 69, 0);
+    justify-content: center;
+    gap: 35px;
+   
+}
+#navbar a{
+    text-decoration: none;
+    font-family:"Lobster Two";
+    font-size: larger;
+    color: white;
+}
+#navbar a:hover{
+    color: rgb(255, 215, 121);
+}
+#navbar a:active{
+    color: bisque;
+}
+#navbar2 a{
+    color: rgb(139, 69, 0);
+}
+#navbar2{
+    background-color: antiquewhite;
+}
+.nav-item{
+    text-align: center;
+    margin: 30%;
+}
+#navbar2 .nav-item:hover{
+  color: #c46c00;
+}
+.video-container{
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+}
+.video{
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+.tag-line-hero{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 228, 194, 0.61);
+    padding: 20px 40px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(4px);
+}
+.tag-line-hero h1{
+    font-family: "Lobster Two";
+    color: rgb(84, 44, 3);
+}
+.tag-line-hero p{
+    font-family: "Dancing Script";
+    font-size: 34px;
+    color: rgb(84, 44, 3);
+    font-weight: 600;
+}
+.tag-line-hero p i{
+    font-family:"Lobster Two";
+    font-size: 34px;
+    color: rgb(84, 44, 3);
+}
+.menu{
+    text-align: center;
+    color: rgb(84, 44, 3);
+    font-family: "Lobster Two";
+    font-size: 46px;
+}
+#contact-line{
+    text-align: center;
+    color: rgb(84, 44, 3);
+    font-family: "Lobster two";
+    font-size: 46px;
+    
+}
+.menu1{
+    color: rgb(84, 44, 3);
+    font-family: "Fleur De leah";
+    font-size: 36px;
+    letter-spacing: 1px;
+    word-spacing: 6px;
+    font-weight: 500;
+}
+  .sweet-menu{
+    justify-content: center;
+    padding-top:85px;
+    margin: 4px;
+    text-align: center;
+  }
+  .menu-1{
+    font-family: "Lobster Two";
+    text-align: center;
+    font-size: 3.5rem;
+    color:rgb(84, 44, 3);
+  }
+  .sweet-menu h2{
+    font-family: "Fleur De Leah";
+    word-spacing: 7px;
+    letter-spacing: 1px;
+    font-size: 3.5rem;
+    color:rgb(84, 44, 3);
+  }
+  .sweet-menu p{
+    font-family: "Dancing Script";
+    font-size: 1.5rem;
+    color: rgb(47, 23, 0) ;
+  }
+  .sweet-menu a{
+    text-decoration: none;
+    font-size: x-large;
+    color: white;
+    background-color:rgb(139, 69, 0);
+    font-family: "Lobster Two";
+    padding: 8px 20px;
+    border-radius: 24px;
+  }
+  .sweet-menu a:hover{
+     color: rgb(255, 215, 121);
+     background-color: rgb(177, 81, 2);
+  }
+  .sweet-menu a:active{
+    color: bisque;
+  }
+.pattern-section {
+  background-color: #fff1e0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='24' viewBox='0 0 88 24'%3E%3Cg fill-rule='evenodd'%3E%3Cg id='autumn' fill='%23fce3ab' fill-opacity='0.54'%3E%3Cpath d='M10 0l30 15 2 1V2.18A10 10 0 0 0 41.76 0H39.7a8 8 0 0 1 .3 2.18v10.58L14.47 0H10zm31.76 24a10 10 0 0 0-5.29-6.76L4 1 2 0v13.82a10 10 0 0 0 5.53 8.94L10 24h4.47l-6.05-3.02A8 8 0 0 1 4 13.82V3.24l31.58 15.78A8 8 0 0 1 39.7 24h2.06zM78 24l2.47-1.24A10 10 0 0 0 86 13.82V0l-2 1-32.47 16.24A10 10 0 0 0 46.24 24h2.06a8 8 0 0 1 4.12-4.98L84 3.24v10.58a8 8 0 0 1-4.42 7.16L73.53 24H78zm0-24L48 15l-2 1V2.18A10 10 0 0 1 46.24 0h2.06a8 8 0 0 0-.3 2.18v10.58L73.53 0H78z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  text-align: center;
+}
+.cake-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 270px);  
+  grid-template-rows: repeat(2, 250px);     
+  gap: 15px;                               
+}
+
+.img-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  width: 270px;
+  height: 250px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.img-box img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease;
+  display: block;
+}
+
+.hover-img{
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.img-box:hover .hover-img {
+  opacity: 1;
+}
+
+.img-box:hover .main-img {
+  opacity: 0;
+}
+.add-to-cart {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  background-color:rgb(139, 69, 0);
+  font-family: "Lobster Two";
+  padding: 8px 20px;
+  border-radius: 24px;
+  text-decoration: none;
+  opacity: 0;
+  z-index: 5;
+  transition: opacity 0.4s ease, transform 0.3s ease;
+}
+.add-to-cart:hover{
+  color: rgb(255, 215, 121);
+  background-color: rgb(177, 81, 2);
+}
+
+.img-box:hover .add-to-cart {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-5px);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+
+.modal-content {
+  background-color: rgb(233, 194, 143); 
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 600px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+
+.modal-body {
+  display: flex;
+  gap: 20px; 
+  align-items: flex-start; 
+}
+
+
+.modal-body img {
+  width: 220px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+
+.modal-text-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-text-box h2 {
+  font-family: "Fleur De leah";
+  font-size: 2.5rem;
+  word-spacing: 2px;
+  letter-spacing: 1px;
+  margin: 0;
+  color: rgb(139,69,0); 
+}
+
+.modal-text-box p {
+  margin: 0;
+  font-family: "Dancing Script";
+  color: #8f4801;
+  font-size: 1.5rem;
+}
+.modal-text-box h5{
+  font-family: "Lobster Two";
+  color: #713a04;
+  font-size: 1.5rem;
+}
+
+.close-btn {
+  position: absolute;
+  top:10px; right:15px;
+  cursor:pointer;
+  font-size:28px;
+  color: rgb(139,69,0);
+}
+.close-btn:hover { color:rgb(95, 37, 0); }
+
+.footer{
+  background-color: antiquewhite;
+  padding: 1%;
+}
+
+    .stroke-line{
+      width: 100%;
+      height: 4px;
+      background-color: rgb(139, 69, 0);
+    }
+
+  /*page sweet*/
+  
+.container2{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px;
+  margin: 18px;
+  padding-bottom: 2px;
+}
+.container2 div{
+  background-color: #ffe9d3;
+}
+.card{
+  height: 350px;
+  width: 300px;
+  border-radius: 18px;
+  padding: 10px;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.card img{
+  object-fit: cover;
+  height: 230px;
+  border: solid;
+  border-color: #ffd5aa;
+}
+.card h3{
+  font-family: Lobster Two;
+  color: #713a04;
+  padding:  20px;
+}
+.card button{
+  border: none;
+  border-radius: 17px;
+  color: white;
+  width: 60%;
+  margin-left: 20%;
+  background-color:rgb(139, 69, 0);
+  font-family: "Lobster Two";
+  padding: 7px 17px;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.18);
+}
+.quick-view-btn:hover {
+  color: rgb(255, 215, 121);
+     background-color: rgb(177, 81, 2);
+  
+}
+/*========IMAGE BANNER====*/
+.img-banner{
+  width: 98%;
+   height: 200px;
+  object-fit: cover;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+  border-radius: 12px;
+}
+
+#image-banner{
+  height: 200px;
+  object-fit: cover;
+}
+
+
+#carouselExample {
+  max-width: 600px;        /* carousel width */
+  margin: 50px auto;       /* center on page */
+  padding: 20px;
+}
+
+#carouselExample .carousel-inner {
+  border-radius: 15px;
+  padding: 30px 20px;
+  background-color: antiquewhite;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#carouselExample .carousel-item p {
+  font-family: 'Dancing Script', cursive;
+  font-size: 20px;
+  color: #4a3c2a;
+  text-align: center;
+  line-height: 1.5;
+  margin: 0;
+}
+
+#carouselExample .carousel-item.active p {
+  transition: opacity 0.5s ease-in-out;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(40%) sepia(100%) saturate(400%) hue-rotate(10deg); /* brownish arrow */
+  width: 35px;
+  height: 35px;
+}
+
+#carouselExample .carousel-control-prev,
+#carouselExample .carousel-control-next {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#carouselExample .carousel-item:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+/* ====== FOOTER SECTION ====== */
+.footer {
+  background-color: antiquewhite;  
+  color: rgb(139, 69, 0);           
+  padding: 50px 20px 20px;
+  text-align: center;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer h3, 
+.footer h4 {
+  color: rgb(139, 69, 0);
+  margin-bottom: 10px;
+  font-style: italic;
+  font-size: 28px;
+  font-family: "Lobster Two";
+}
+.footer-logo{
+  height: 150px;
+}
+.footer p {
+  font-size: 22px;
+  line-height: 1.5;
+  font-family: "Lobster Two";
+
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer ul li a {
+  text-decoration: none;
+  color: rgb(139, 69, 0);
+  font-family: "Lobster Two";
+  font-size: 22px;
+  transition: color 0.3s ease;
+}
+
+.footer ul li a:hover {
+  color: rgb(214, 122, 31);  
+}
+.amima{
+  text-decoration: none;
+  color: #713a04;
+}
+.social-links a {
+  display: inline-block;
+  margin-right: 12px;
+  text-decoration: none;
+  color: rgb(139, 69, 0);
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+#social-links a{
+  text-decoration: none;
+  color: rgb(251, 248, 243);
+  font-size: 18px;
+  transition: all 0.3s ease;
+  padding-top: 8px;
+}
+#social-links a:hover{
+   color: rgb(255, 215, 121);
+}
+.amima:hover{
+  color: rgb(214, 122, 31);
+}
+.social-links a:hover {
+  color: rgb(197, 99, 7);
+  transform: scale(1.1);
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(139, 69, 0, 0.2);
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 16px;
+}
+/* FOOTER COMPLETE*/
+
+
+ 
+  /* ABOUT US PAGE*/
+   
+  .section-text {
+    font-size: 25px;
+    font-family: "Dancing Script";
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: rgb(139, 69, 0);
+    letter-spacing: 1px;
+  }
+  
+  
+#carouselExample {
+  max-width: 600px;        /* carousel width */
+  margin: 50px auto;       /* center on page */
+  padding: 20px;
+}
+
+#carouselExample .carousel-inner {
+  border-radius: 15px;
+  padding: 30px 20px;
+  background-color: antiquewhite;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#carouselExample .carousel-item p {
+  font-family: 'Dancing Script', cursive;
+  font-size: 20px;
+  color: #4a3c2a;
+  text-align: center;
+  line-height: 1.5;
+  margin: 0;
+}
+
+#carouselExample .carousel-item.active p {
+  transition: opacity 0.5s ease-in-out;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(40%) sepia(100%) saturate(400%) hue-rotate(10deg); /* brownish arrow */
+  width: 35px;
+  height: 35px;
+}
+
+#carouselExample .carousel-control-prev,
+#carouselExample .carousel-control-next {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#carouselExample .carousel-item:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+  
+  /* ================= RATINGS ================ */
+  .ratings {
+    background: #b16838;
+  }
+  
+  .rating-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    color: #a15d30;
+    font-size: 20px;
+    font-family: "Lobster Two";
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  /* ================= MISSION & VISION SECTION =============== */
+  
+.mission-vision{
+  background: linear-gradient(to top, rgb(255, 217, 171), rgb(255, 242, 217));
+}
+  
+
+  
+  .mv-card {
+    
+    background: antiquewhite;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    
+    border-left: 6px solid #a15d30;
+  }
+  
+ 
+  
+  .mv-title {
+    text-align: center;
+    font-family: 'Fleur De Leah', cursive;
+    color:rgb(99, 36, 0) ;
+    margin-bottom: 12px;
+    font-size: 40px;
+  
+  }
+  
+  .mv-card p {
+    font-size: 20px;
+    line-height: 1.7;
+    color:rgb(114, 70, 45) ;
+    font-family: "Dancing Script";
+  }
+  
+
+  .event-box {
+    padding: 20px;
+    border-radius: 12px;
+  
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease-in-out;
+  }
+
+  .special-products {
+    background: #a36236;
+  }
+  
+  .product-card {
+    text-align: center;
+    padding: 15px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+
+.banner-img {
+  height: 75vh;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.banner-heading {
+  font-family: 'Lobster Two', cursive;
+  font-size: 70px;
+  letter-spacing: 7px;
+}
+
+.banner-text {
+  font-family: "Dancing Script";
+  font-size: 22px;
+  margin-top: 10px;
+  font-weight: 400;
+}
+
+.carousel-caption {
+  bottom: 0;
+  font-family: "Lobster";
+  top: 0;
+}
+
+.carousel-item {
+  position: relative;
+}
+
+
+.team-section {
+ background: linear-gradient(to bottom, rgb(253, 225, 190), rgb(255, 242, 217))
+}
+
+.team-subtitle {
+  font-size: 16px;
+  color: #555;
+  font-family: "Dancing Script";
+}
+
+.team-card {
+  background: #ffffff;
+  padding: 25px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: 0.3s ease-in-out;
+}
+
+
+.team-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+
+
+.product-card img{
+  height: 400px;
+  width: 100%;
+  
+}
+.span{
+  color: #713a04;
+  font-family: "Fleur De Leah";
+  font-size: 25px;
+  font-weight: bolder;
+  letter-spacing: 7px;
+  padding: 20px;
+}
+.event-title{
+  color: #552f17;
+  text-align: center;
+  font-family: "Fleur De Leah";
+  font-size: 28px;
+}
+.event-text{
+  font-family: "Dancing Script";font-size: 24px;
+  letter-spacing: 0.5;
+
+}
+/* Team Section */
+.team-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card img {
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.team-card:hover img {
+  transform: scale(1.1);
+}
+
+.team-name,
+.team-role {
+  transition:  0.3s ease;
+}
+
+.team-card:hover .team-name,
+.team-card:hover .team-role {
+  color: #4d360b; 
+}
+
+
+.product-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card img {
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+.product-card:hover .span {
+  color: #6e4014; 
+}
+
+
+.event-box {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.event-box:hover .event-title {
+  color: #442615; 
+   transform: scale(1.1); 
+}
+
+.event-box:hover .event-text {
+  color: #4b3317;
+  transform: scale(1.1); 
+}
+.ab-line{
+  font-family: "Dancing Script";
+  font-size: xx-large;
+  color: #6e4014;
+}
+.teamname{
+  font-family: "Lobster Two";
+  font-size: 30px;
+  color: #442615;
+}
+.teamrole{
+  font-family: "Lobster Two";
+  font-size: x-large;
+  color: #703003;
+
+}
+ .team-card{
+  background-color: antiquewhite;
+  padding: 0px;
+  border: solid 1px rgb(255, 212, 170);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+ .team-card:hover{
+  transform: translateY(-7px);   
+  box-shadow: 0 8px 20px rgba(255, 224, 185, 0.893);
+ }
+ 
+ .team-title{
+  font-family: "Dancing Script";
+  font-size: x-large;
+  color: #703003;
+  font-weight: 600;
+ }
+
+
+ .events-section {
+  text-align: center;
+  padding: 8px;
+  margin: 8px;
+  font-family: 'Dancing Script', cursive;
+}
+
+.events-section h2 {
+  font-size: 48px;
+  font-family: "Lobster Two";
+  color: #703003;
+  
+}
+
+.events-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.event-card {
+  background-color: antiquewhite;
+  border-radius: 15px;
+  width: 380px;
+  height: 400px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.event-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.event-card h3 {
+  font-size: 26px;
+  color: rgb(139, 69, 0);
+  margin-bottom: 8px;
+  font-family: "Lobster Two";
+}
+
+.event-card p {
+  font-size: 28px;
+  color:  rgb(139, 69, 0);
+  line-height: 1.4;
+}
+.services{
+  background-color: #a15d30;
+  padding: 55px;
+  margin-top: 70px;
+}
+#s-services{
+  padding-bottom: 25px;
+}
+.glass-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  height: 100%;
+  transition: 0.3s;
+}
+
+.glass-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.20);
+}
+#icon{
+  font-size: 50px;
+  color: #703003;
+}
+.menu5{
+  font-size: 60px;
+  font-style: italic;
+  font-weight: 500;
+  padding: 15px;
+  font-family: "Lobster Two";
+  color: #703003;
+}
+
+
+:root{
+  --choco: rgb(139, 69, 0);
+  --choco-light: rgba(139, 69, 0, 0.85);
+  --shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+.btn-accent2 {
+  background: var(--choco);
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 8px;
+  transition: 0.3s;
+  width: 100%;
+  
+}
+
+.btn-accent2:hover {
+  background: var(--choco-light);
+  transform: scale(1.05);
+}
+.hero-banner {
+  background: url("../image/for\ Contact.png") center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.form-control:focus {
+  border-color: var(--choco);
+  box-shadow: 0 0 0 0.15rem rgba(139, 69, 0, 0.3);
+}
+.glass-box {
+  background: rgba(255, 255, 255, 0);
+  border: 1px solid rgba(255, 255, 255, 0);
+  backdrop-filter: blur(2px);
+  padding: 30px;
+  border-radius: 20px;
+  z-index: 2;
+  max-width: 500px;
+  margin: auto;
+}
+#contact-banner{
+  font-family: "Lobster Two";
+  color: whitesmoke;
+  font-size: 60px;
+}
+.contact-line{
+  font-family: "Lobster Two";
+  color: whitesmoke;
+  font-size: xx-large;
+}
+#msg{
+  font-family: "Lobster Two";
+  color: #6e4014;
+  font-size: 42px;
+}
+label{
+  font-family: "Lobster Two";
+  color: #703003;
+  font-size: x-large;
+}
+.btn-accent {
+  background: var(--choco);
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 8px;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.btn-accent:hover {
+  background: var(--choco-light);
+  transform: scale(1.05);
+}
+.info{
+  font-family: "Lobster Two";
+  font-size: x-large;
+  color: #6e4014;
+}
+.icon-wrap {
+  width: 58px;
+  height: 58px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.glass-card{
+  text-align: center;
+  justify-content: center;
+}
+.info2{
+  color: #854a14;
+  font-family: "Dancing Script";
+  font-size: larger;
+}
+.list{
+  list-style-type: none;
+   color: #854a14;
+  font-family: "Dancing Script";
+  line-height: 3;
+  font-size:x-large;
+}
+#whyus{
+   font-family: "Lobster Two";
+   font-size:xx-large;
+}
+.contact-link{
+  font-family: "Lobster Two";
+  text-decoration: none;
+  color: whitesmoke;
+  font-size:x-large;
+}
+.section-first{
+  background-image: url(../image/Untitled\ design\ \(1\).png);
+}
+
+.first-content-content {
+position: relative;
+z-index: 10;
+color: #fff;
+}
+
+
+.first-content-content h1 {
+font-size: 3rem;
+font-weight: 700;
+color: whitesmoke;
+text-align: center;
+font-size: 80px;
+padding-top:  200px;
+font-family: "Lobster Two";
+
+}
+
+
+.first-content-content a {
+  text-decoration: none;
+    font-size: x-large;
+    color: white;
+    background-color:rgb(139, 69, 0);
+    font-family: "Lobster Two";
+    padding: 8px 20px;
+    text-align: center;
+    margin-left: 46.5%;
+    border-radius: 24px;
+transition: 0.3s ease-in-out;
+}
+
+
+.first-content-content a:hover {
+color: rgb(255, 215, 121);
+     background-color: rgb(177, 81, 2);
+}
+.glass-card{
+  background-color: rgb(255, 244, 230);
+}
+#whyus{
+  color: rgb(92, 50, 10);
+}
